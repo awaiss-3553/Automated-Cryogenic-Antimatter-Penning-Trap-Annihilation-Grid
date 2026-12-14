@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797243999 source:c:\users\user\downloads\automated-cryogenic-antimatter-penning-trap-annihilation-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
